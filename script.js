@@ -47,6 +47,202 @@ const projects = [
   }
 ];
 
+const workResults = [
+  {
+    title: "活跃的市场活动",
+    summary: "从峰会、网安周到品牌发布，把线下场域转化为可传播的品牌资产和线索入口。",
+    groups: [
+      {
+        title: "品质峰会",
+        items: [
+          {
+            title: "更多维，更硬核｜一串数字，揭秘长亭科技2024网安周足迹",
+            desc: "网安周传播复盘与活动成果表达",
+            url: "https://mp.weixin.qq.com/s/pXjnXx7JWXIwNkv1NnF12w",
+            image: "assets/work-results/event-summit-02.jpg"
+          },
+          {
+            title: "世界互联网大会怎么逛？一看，二玩，三听",
+            desc: "大会参展动线设计与互动内容策划",
+            url: "https://mp.weixin.qq.com/s/KG2OUmnMILX9wblpf52ZsA",
+            image: "assets/work-results/event-summit-03.jpg"
+          }
+        ]
+      },
+      {
+        title: "品牌活动",
+        items: [
+          {
+            title: "即刻预约！长亭“WAF+AI”再度跃迁，1月7日语义3.0发布会邀您共启新篇",
+            desc: "新品发布会预热与报名转化",
+            url: "https://mp.weixin.qq.com/s/azZJoz9XMzYE1vDQmej9Tw",
+            image: "assets/work-results/event-brand-01.jpg"
+          },
+          {
+            title: "新品发布｜长亭「御衡」，突破BAS能力边界",
+            desc: "品牌发布叙事与产品价值包装",
+            url: "https://mp.weixin.qq.com/s/ZbG1vWT5BJUZZMex1LyoTw",
+            image: "assets/work-results/event-brand-02.jpg"
+          },
+          {
+            title: "ONE NODE | 长亭2022年度发布会邀您见证：1+2+2+2+1=？",
+            desc: "年度发布会主题策划与传播承接",
+            url: "https://mp.weixin.qq.com/s/2vpQYGfTDn1-apQf9TKr2w",
+            image: "assets/work-results/event-brand-03.jpg"
+          },
+          {
+            title: "最新版图！看不同城市的长亭颜色",
+            desc: "公司品牌视觉与城市化表达",
+            url: "https://mp.weixin.qq.com/s/bC2s6fE9f0nLw4w4XXo49A",
+            image: "assets/work-results/event-brand-04.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    title: "我编写的技术报告",
+    summary: "把攻防演练、安全运营和技术趋势沉淀成可下载、可转发、可销售跟进的内容资产。",
+    groups: [
+      {
+        title: "技术报告",
+        items: [
+          {
+            title: "全网首发 | 阿里云 X 长亭重磅推出《实战攻防-企业红蓝对抗实践指南》",
+            desc: "联合技术报告首发与攻防实践指南推广",
+            url: "https://mp.weixin.qq.com/s/LPnStiRB0OtXByo6DrcH5w",
+            image: "assets/work-results/tech-report-01.jpg"
+          },
+          {
+            title: "阿里云 X 长亭科技再度联手，重磅报告历数6年攻防之变",
+            desc: "联合报告策划、撰写与发布传播",
+            url: "https://mp.weixin.qq.com/s/8llYt2l0Z2JN98itZYAYQQ",
+            image: "assets/work-results/tech-report-02.jpg"
+          },
+          {
+            title: "来了｜长亭实战攻防报告如期而至，连续四年，免费申请",
+            desc: "年度攻防报告内容包装与获客承接",
+            url: "https://mp.weixin.qq.com/s/qAid6VUiXkbCvOKqIfUDlQ",
+            image: "assets/work-results/tech-report-03.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    title: "我包装的案例",
+    summary: "将客户落地实践提炼为清晰故事线，服务品牌信任、行业拓展和销售赋能。",
+    groups: [
+      {
+        title: "客户案例",
+        items: [
+          {
+            title: "长亭走进中国海关，点亮10万主机全国安全一张网",
+            desc: "大型政企客户案例包装",
+            url: "https://mp.weixin.qq.com/s/R6RtEme3-Qd_fKKB1TJw6g",
+            image: "assets/work-results/case-packaging-01.jpg"
+          },
+          {
+            title: "长亭X魅族：All in AI与多云安全擦出火花",
+            desc: "科技客户实践案例叙事",
+            url: "https://mp.weixin.qq.com/s/ygr_W3pmaRzF_u1C28xfrQ",
+            image: "assets/work-results/case-packaging-02.jpg"
+          },
+          {
+            title: "郑州铁路局X长亭科技：居“天地之中”，镇守“中国铁路心脏”安全跳动",
+            desc: "交通行业客户案例包装",
+            url: "https://mp.weixin.qq.com/s/AL2mP8a1LI6DBF2Lgrukug",
+            image: "assets/work-results/case-packaging-03.jpg"
+          },
+          {
+            title: "T3出行X长亭科技｜安全向左一步，出行畅通无阻",
+            desc: "出行行业客户案例包装",
+            url: "https://mp.weixin.qq.com/s/C9qE1gy3CcUkhx8hoibUnw",
+            image: "assets/work-results/case-packaging-04.jpg"
+          },
+          {
+            title: "中信证券|与长亭科技共建SOAR平台之后……",
+            desc: "金融行业案例与平台价值表达",
+            url: "https://mp.weixin.qq.com/s/3QS8q81iFr1aWe-R8fiFhQ",
+            image: "assets/work-results/case-packaging-05.jpg"
+          },
+          {
+            title: "【长亭科技X头部人工智能公司】“AI”X“Security”=风险管理的∞大",
+            desc: "AI 行业客户案例与风险管理价值包装",
+            url: "https://mp.weixin.qq.com/s/JWADc-elcIrMG8harx9b9g",
+            image: "assets/work-results/case-packaging-06.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    title: "我做过的产品GTM",
+    summary: "覆盖 WAF、AI 安全、EASM、开源工具与能力全景图，支撑产品从发布到市场心智建立。",
+    groups: [
+      {
+        title: "产品GTM",
+        items: [
+          {
+            title: "官宣 | 阿里云主机安全因子融入长亭，全面防护能力打通",
+            desc: "联合产品方案发布与价值主张提炼",
+            url: "https://mp.weixin.qq.com/s/E5SSQfAmpoy74IBs1Y6oEQ",
+            image: "assets/work-results/product-marketing-01.jpg"
+          },
+          {
+            title: "联手霸榜 | 2020攻防演习，首次实现云上云下一体防护",
+            desc: "产品能力战绩化表达与行业背书",
+            url: "https://mp.weixin.qq.com/s/qzOMMnt3muEIJejzoqEvRA",
+            image: "assets/work-results/product-marketing-02.jpg"
+          },
+          {
+            title: "WAF 第一！长亭雷池强势登顶国内硬件市场份额榜首",
+            desc: "市场份额背书与核心产品心智强化",
+            url: "https://mp.weixin.qq.com/s/QHh6KAmX04jXcyZ9kQv_Rw",
+            image: "assets/work-results/gtm-01.jpg"
+          },
+          {
+            title: "长亭「捕虾」工具开源首发！企业级 OpenClaw 风险监控实战指南",
+            desc: "开源工具首发与技术增长内容",
+            url: "https://mp.weixin.qq.com/s/7ulMHOXIiaGU8fGxAihA4A",
+            image: "assets/work-results/gtm-02.jpg"
+          },
+          {
+            title: "无惧封禁！Cursor最佳国产平替诞生，彻底告别代码泄露风险",
+            desc: "AI 产品卖点包装与场景化传播",
+            url: "https://mp.weixin.qq.com/s/pzF4u867CByOmtGxLUklqQ",
+            image: "assets/work-results/gtm-03.jpg"
+          },
+          {
+            title: "焕新，2025长亭科技安全能力全景图！",
+            desc: "公司级能力图谱梳理与产品矩阵表达",
+            url: "https://mp.weixin.qq.com/s/eXgnBsI9MZy29yc7rxe-1w",
+            image: "assets/work-results/gtm-04.jpg"
+          },
+          {
+            title: "备战｜蜜罐诱饵陷阱配置攻略",
+            desc: "产品使用内容与运营增长素材",
+            url: "https://mp.weixin.qq.com/s/EUq09bpKJeOroNYtqhc9VA",
+            image: "assets/work-results/gtm-05.jpg"
+          },
+          {
+            title: "6小时攻方全链路入侵实录（附长亭对抗式检测方案）",
+            desc: "攻防故事化表达与检测方案推广",
+            url: "https://mp.weixin.qq.com/s/Rg8O7IHp1QN4XQAnb8h3Lg",
+            image: "assets/work-results/gtm-06.jpg"
+          },
+          {
+            title: "国内唯一！长亭科技入选国际权威机构EASM报告",
+            desc: "行业报告背书与 EASM 产品势能传播",
+            url: "https://mp.weixin.qq.com/s/Blu5ww90XgW6NdlveQ3Mbg",
+            image: "assets/work-results/gtm-07.jpg"
+          }
+        ]
+      }
+    ]
+  }
+];
+
 const reduceMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
 const flowImages = [
   "assets/flow-marble-blue-pink.png",
@@ -751,6 +947,81 @@ elements.tabs.forEach((tab) => {
 });
 
 renderProject(0);
+
+function createWorkResultCard(item, groupTitle) {
+  const link = document.createElement("a");
+  link.className = "result-card";
+  link.href = item.url;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  link.setAttribute("aria-label", `打开文章：${item.title}`);
+
+  const media = document.createElement("span");
+  media.className = "result-media";
+
+  const image = document.createElement("img");
+  image.src = item.image;
+  image.alt = item.title;
+  image.loading = "lazy";
+  media.appendChild(image);
+
+  const body = document.createElement("span");
+  body.className = "result-body";
+
+  const label = document.createElement("span");
+  label.className = "result-label";
+  label.textContent = groupTitle;
+
+  const title = document.createElement("strong");
+  title.textContent = item.title;
+
+  const desc = document.createElement("span");
+  desc.className = "result-desc";
+  desc.textContent = item.desc;
+
+  const action = document.createElement("span");
+  action.className = "result-action";
+  action.textContent = "查看原文";
+
+  body.append(label, title, desc, action);
+  link.append(media, body);
+  return link;
+}
+
+function renderWorkResults() {
+  const container = document.querySelector("[data-work-results]");
+  if (!container) return;
+
+  const sections = workResults.map((section) => {
+    const article = document.createElement("article");
+    article.className = "result-group";
+
+    const header = document.createElement("div");
+    header.className = "result-group-header";
+
+    const title = document.createElement("h3");
+    title.textContent = section.title;
+
+    const summary = document.createElement("p");
+    summary.textContent = section.summary;
+
+    header.append(title, summary);
+    article.appendChild(header);
+
+    const grid = document.createElement("div");
+    grid.className = "result-grid";
+    section.groups.forEach((group) => {
+      grid.append(...group.items.map((item) => createWorkResultCard(item, group.title)));
+    });
+    article.appendChild(grid);
+
+    return article;
+  });
+
+  container.replaceChildren(...sections);
+}
+
+renderWorkResults();
 
 function initPortfolioGallery() {
   const grid = document.querySelector("[data-portfolio-grid]");
